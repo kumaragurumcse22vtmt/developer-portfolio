@@ -1,0 +1,10 @@
+# IDE / OS Files
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.log
+
+# Dependencies (if ever added)
+node_modules/
+.env
